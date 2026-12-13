@@ -151,7 +151,7 @@ object RequerimentoParser {
         }
 
         var data: String? = null
-        val matchDataBaixa = Regex("(?i)data\\s+(?:da\\s+)?baixa\\s*:?\\s*(\\d{1,2})[/\\-.](\\d{1,2})[/\\-.](\d{4})")
+        val matchDataBaixa = Regex("(?i)data\\s+(?:da\\s+)?baixa\\s*:?\\s*(\\d{1,2})[/\\-.](\\d{1,2})[/\\-.](\\d{4})")
             .find(texto)
 
         if (matchDataBaixa != null) {
